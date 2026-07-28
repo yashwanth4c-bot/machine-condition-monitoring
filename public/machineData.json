@@ -1,42 +1,441 @@
 [
-  {"reading_id":1,"machine_id":"M001","vibration":2.5,"temperature":45,"alert_flag":"Normal","recorded_at":"2026-07-26 09:00"},
-  {"reading_id":2,"machine_id":"M002","vibration":6.8,"temperature":72,"alert_flag":"Warning","recorded_at":"2026-07-26 09:10"},
-  {"reading_id":3,"machine_id":"M003","vibration":3.1,"temperature":50,"alert_flag":"Normal","recorded_at":"2026-07-26 09:20"},
-  {"reading_id":4,"machine_id":"M001A","vibration":null,"temperature":47,"alert_flag":"Normal","recorded_at":"2026-07-26 09:30"},
-  {"reading_id":5,"machine_id":"TEST001","vibration":9.5,"temperature":90,"alert_flag":"Warning","recorded_at":"2026-07-26 09:40"},
-  {"reading_id":6,"machine_id":"M004","vibration":2.7,"temperature":46,"alert_flag":"Normal","recorded_at":"2026-07-26 09:50"},
-  {"reading_id":7,"machine_id":"M005","vibration":3.0,"temperature":49,"alert_flag":"Normal","recorded_at":"2026-07-26 10:00"},
-  {"reading_id":8,"machine_id":"M006","vibration":7.2,"temperature":76,"alert_flag":"Warning","recorded_at":"2026-07-26 10:10"},
-  {"reading_id":9,"machine_id":"M007","vibration":2.9,"temperature":44,"alert_flag":"Normal","recorded_at":"2026-07-26 10:20"},
-  {"reading_id":10,"machine_id":"M008","vibration":5.8,"temperature":68,"alert_flag":"Warning","recorded_at":"2026-07-26 10:30"},
-  {"reading_id":11,"machine_id":"M009","vibration":2.3,"temperature":42,"alert_flag":"Normal","recorded_at":"2026-07-26 10:40"},
-  {"reading_id":12,"machine_id":"M010","vibration":4.9,"temperature":60,"alert_flag":"Warning","recorded_at":"2026-07-26 10:50"},
-  {"reading_id":13,"machine_id":"M011","vibration":2.6,"temperature":46,"alert_flag":"Normal","recorded_at":"2026-07-26 11:00"},
-  {"reading_id":14,"machine_id":"M012","vibration":6.5,"temperature":71,"alert_flag":"Warning","recorded_at":"2026-07-26 11:10"},
-  {"reading_id":15,"machine_id":"M013","vibration":3.2,"temperature":51,"alert_flag":"Normal","recorded_at":"2026-07-26 11:20"},
-  {"reading_id":16,"machine_id":"M014","vibration":7.0,"temperature":78,"alert_flag":"Warning","recorded_at":"2026-07-26 11:30"},
-  {"reading_id":17,"machine_id":"M015","vibration":2.1,"temperature":43,"alert_flag":"Normal","recorded_at":"2026-07-26 11:40"},
-  {"reading_id":18,"machine_id":"M016","vibration":6.1,"temperature":69,"alert_flag":"Warning","recorded_at":"2026-07-26 11:50"},
-  {"reading_id":19,"machine_id":"M017","vibration":2.8,"temperature":47,"alert_flag":"Normal","recorded_at":"2026-07-26 12:00"},
-  {"reading_id":20,"machine_id":"M018","vibration":7.5,"temperature":80,"alert_flag":"Warning","recorded_at":"2026-07-26 12:10"},
-  {"reading_id":21,"machine_id":"M019","vibration":3.3,"temperature":52,"alert_flag":"Normal","recorded_at":"2026-07-26 12:20"},
-  {"reading_id":22,"machine_id":"M020","vibration":5.9,"temperature":66,"alert_flag":"Warning","recorded_at":"2026-07-26 12:30"},
-  {"reading_id":23,"machine_id":"M021","vibration":2.7,"temperature":45,"alert_flag":"Normal","recorded_at":"2026-07-26 12:40"},
-  {"reading_id":24,"machine_id":"M022","vibration":6.7,"temperature":73,"alert_flag":"Warning","recorded_at":"2026-07-26 12:50"},
-  {"reading_id":25,"machine_id":"M023","vibration":2.9,"temperature":48,"alert_flag":"Normal","recorded_at":"2026-07-26 13:00"},
-  {"reading_id":26,"machine_id":"M024","vibration":7.1,"temperature":79,"alert_flag":"Warning","recorded_at":"2026-07-26 13:10"},
-  {"reading_id":27,"machine_id":"M025","vibration":3.4,"temperature":53,"alert_flag":"Normal","recorded_at":"2026-07-26 13:20"},
-  {"reading_id":28,"machine_id":"M026","vibration":6.3,"temperature":70,"alert_flag":"Warning","recorded_at":"2026-07-26 13:30"},
-  {"reading_id":29,"machine_id":"M027","vibration":2.5,"temperature":44,"alert_flag":"Normal","recorded_at":"2026-07-26 13:40"},
-  {"reading_id":30,"machine_id":"M028","vibration":5.6,"temperature":67,"alert_flag":"Warning","recorded_at":"2026-07-26 13:50"},
-  {"reading_id":31,"machine_id":"M029","vibration":3.0,"temperature":49,"alert_flag":"Normal","recorded_at":"2026-07-26 14:00"},
-  {"reading_id":32,"machine_id":"M030","vibration":6.9,"temperature":75,"alert_flag":"Warning","recorded_at":"2026-07-26 14:10"},
-  {"reading_id":33,"machine_id":"M031","vibration":2.6,"temperature":46,"alert_flag":"Normal","recorded_at":"2026-07-26 14:20"},
-  {"reading_id":34,"machine_id":"M032","vibration":7.4,"temperature":81,"alert_flag":"Warning","recorded_at":"2026-07-26 14:30"},
-  {"reading_id":35,"machine_id":"M033","vibration":3.2,"temperature":50,"alert_flag":"Normal","recorded_at":"2026-07-26 14:40"},
-  {"reading_id":36,"machine_id":"M034","vibration":6.2,"temperature":72,"alert_flag":"Warning","recorded_at":"2026-07-26 14:50"},
-  {"reading_id":37,"machine_id":"M035","vibration":2.4,"temperature":45,"alert_flag":"Normal","recorded_at":"2026-07-26 15:00"},
-  {"reading_id":38,"machine_id":"M036","vibration":7.3,"temperature":77,"alert_flag":"Warning","recorded_at":"2026-07-26 15:10"},
-  {"reading_id":39,"machine_id":"M037","vibration":2.8,"temperature":47,"alert_flag":"Normal","recorded_at":"2026-07-26 15:20"},
-  {"reading_id":40,"machine_id":"UNRELATED","vibration":0,"temperature":0,"alert_flag":"Normal","recorded_at":"2026-07-26 15:30"}
+  {
+    "reading_id": 1,
+    "machine_id": "M001",
+    "vibration": 2.5,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 09:00"
+  },
+  {
+    "reading_id": 2,
+    "machine_id": "M001",
+    "vibration": 6.8,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 09:05"
+  },
+  {
+    "reading_id": 3,
+    "machine_id": "M001",
+    "vibration": 2.6,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 09:10"
+  },
+
+  {
+    "reading_id": 4,
+    "machine_id": "M002",
+    "vibration": 6.5,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 09:15"
+  },
+  {
+    "reading_id": 5,
+    "machine_id": "M002",
+    "vibration": 6.7,
+    "temperature": 74,
+    "recorded_at": "2026-07-26 09:20"
+  },
+  {
+    "reading_id": 6,
+    "machine_id": "M002",
+    "vibration": 6.9,
+    "temperature": 76,
+    "recorded_at": "2026-07-26 09:25"
+  },
+
+  {
+    "reading_id": 7,
+    "machine_id": "M003",
+    "vibration": 2.8,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 09:30"
+  },
+  {
+    "reading_id": 8,
+    "machine_id": "M003",
+    "vibration": 2.9,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 09:35"
+  },
+  {
+    "reading_id": 9,
+    "machine_id": "M003",
+    "vibration": 2.7,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 09:40"
+  },
+
+  {
+    "reading_id": 10,
+    "machine_id": "M004",
+    "vibration": 6.2,
+    "temperature": 71,
+    "recorded_at": "2026-07-26 09:45"
+  },
+  {
+    "reading_id": 11,
+    "machine_id": "M004",
+    "vibration": 6.4,
+    "temperature": 73,
+    "recorded_at": "2026-07-26 09:50"
+  },
+  {
+    "reading_id": 12,
+    "machine_id": "M004",
+    "vibration": 6.6,
+    "temperature": 75,
+    "recorded_at": "2026-07-26 09:55"
+  },
+
+  {
+    "reading_id": 13,
+    "machine_id": "M005",
+    "vibration": 2.4,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 10:00"
+  },
+  {
+    "reading_id": 14,
+    "machine_id": "M005",
+    "vibration": 6.3,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 10:05"
+  },
+  {
+    "reading_id": 15,
+    "machine_id": "M005",
+    "vibration": 2.5,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 10:10"
+  },
+
+  {
+    "reading_id": 16,
+    "machine_id": "M006",
+    "vibration": 2.9,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 10:15"
+  },
+  {
+    "reading_id": 17,
+    "machine_id": "M006",
+    "vibration": 3.0,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 10:20"
+  },
+  {
+    "reading_id": 18,
+    "machine_id": "M006",
+    "vibration": 2.8,
+    "temperature": 49,
+    "recorded_at": "2026-07-26 10:25"
+  },
+
+  {
+    "reading_id": 19,
+    "machine_id": "M007",
+    "vibration": 6.4,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 10:30"
+  },
+  {
+    "reading_id": 20,
+    "machine_id": "M007",
+    "vibration": 6.5,
+    "temperature": 74,
+    "recorded_at": "2026-07-26 10:35"
+  },
+    {
+    "reading_id": 21,
+    "machine_id": "M007",
+    "vibration": 6.7,
+    "temperature": 76,
+    "recorded_at": "2026-07-26 10:40"
+  },
+
+  {
+    "reading_id": 22,
+    "machine_id": "M008",
+    "vibration": 2.5,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 10:45"
+  },
+  {
+    "reading_id": 23,
+    "machine_id": "M008",
+    "vibration": 6.5,
+    "temperature": 73,
+    "recorded_at": "2026-07-26 10:50"
+  },
+  {
+    "reading_id": 24,
+    "machine_id": "M008",
+    "vibration": 2.7,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 10:55"
+  },
+
+  {
+    "reading_id": 25,
+    "machine_id": "M009",
+    "vibration": 2.6,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 11:00"
+  },
+  {
+    "reading_id": 26,
+    "machine_id": "M009",
+    "vibration": 2.7,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 11:05"
+  },
+  {
+    "reading_id": 27,
+    "machine_id": "M009",
+    "vibration": 2.8,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 11:10"
+  },
+
+  {
+    "reading_id": 28,
+    "machine_id": "M010",
+    "vibration": 6.6,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 11:15"
+  },
+  {
+    "reading_id": 29,
+    "machine_id": "M010",
+    "vibration": 6.8,
+    "temperature": 74,
+    "recorded_at": "2026-07-26 11:20"
+  },
+  {
+    "reading_id": 30,
+    "machine_id": "M010",
+    "vibration": 6.9,
+    "temperature": 77,
+    "recorded_at": "2026-07-26 11:25"
+  },
+
+  {
+    "reading_id": 31,
+    "machine_id": "M011",
+    "vibration": 2.5,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 11:30"
+  },
+  {
+    "reading_id": 32,
+    "machine_id": "M011",
+    "vibration": 6.4,
+    "temperature": 71,
+    "recorded_at": "2026-07-26 11:35"
+  },
+  {
+    "reading_id": 33,
+    "machine_id": "M011",
+    "vibration": 2.6,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 11:40"
+  },
+
+  {
+    "reading_id": 34,
+    "machine_id": "M012",
+    "vibration": 2.9,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 11:45"
+  },
+  {
+    "reading_id": 35,
+    "machine_id": "M012",
+    "vibration": 2.8,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 11:50"
+  },
+  {
+    "reading_id": 36,
+    "machine_id": "M012",
+    "vibration": 3.0,
+    "temperature": 49,
+    "recorded_at": "2026-07-26 11:55"
+  },
+
+  {
+    "reading_id": 37,
+    "machine_id": "M013",
+    "vibration": 6.5,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 12:00"
+  },
+  {
+    "reading_id": 38,
+    "machine_id": "M013",
+    "vibration": 6.7,
+    "temperature": 73,
+    "recorded_at": "2026-07-26 12:05"
+  },
+  {
+    "reading_id": 39,
+    "machine_id": "M013",
+    "vibration": 6.8,
+    "temperature": 75,
+    "recorded_at": "2026-07-26 12:10"
+  },
+
+  {
+    "reading_id": 40,
+    "machine_id": "M014",
+    "vibration": 2.5,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 12:15"
+  },
+    {
+    "reading_id": 41,
+    "machine_id": "M014",
+    "vibration": 6.3,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 12:20"
+  },
+  {
+    "reading_id": 42,
+    "machine_id": "M014",
+    "vibration": 2.7,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 12:25"
+  },
+
+  {
+    "reading_id": 43,
+    "machine_id": "M015",
+    "vibration": 2.8,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 12:30"
+  },
+  {
+    "reading_id": 44,
+    "machine_id": "M015",
+    "vibration": 2.9,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 12:35"
+  },
+  {
+    "reading_id": 45,
+    "machine_id": "M015",
+    "vibration": 3.0,
+    "temperature": 49,
+    "recorded_at": "2026-07-26 12:40"
+  },
+
+  {
+    "reading_id": 46,
+    "machine_id": "M016",
+    "vibration": 6.5,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 12:45"
+  },
+  {
+    "reading_id": 47,
+    "machine_id": "M016",
+    "vibration": 6.7,
+    "temperature": 74,
+    "recorded_at": "2026-07-26 12:50"
+  },
+  {
+    "reading_id": 48,
+    "machine_id": "M016",
+    "vibration": 6.9,
+    "temperature": 76,
+    "recorded_at": "2026-07-26 12:55"
+  },
+
+  {
+    "reading_id": 49,
+    "machine_id": "M017",
+    "vibration": 2.6,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 13:00"
+  },
+  {
+    "reading_id": 50,
+    "machine_id": "M017",
+    "vibration": 6.4,
+    "temperature": 72,
+    "recorded_at": "2026-07-26 13:05"
+  },
+  {
+    "reading_id": 51,
+    "machine_id": "M017",
+    "vibration": 2.7,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 13:10"
+  },
+
+  {
+    "reading_id": 52,
+    "machine_id": "M018",
+    "vibration": 2.8,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 13:15"
+  },
+  {
+    "reading_id": 53,
+    "machine_id": "M018",
+    "vibration": 2.9,
+    "temperature": 48,
+    "recorded_at": "2026-07-26 13:20"
+  },
+  {
+    "reading_id": 54,
+    "machine_id": "M018",
+    "vibration": 3.0,
+    "temperature": 49,
+    "recorded_at": "2026-07-26 13:25"
+  },
+
+  {
+    "reading_id": 55,
+    "machine_id": "M019",
+    "vibration": 6.6,
+    "temperature": 73,
+    "recorded_at": "2026-07-26 13:30"
+  },
+  {
+    "reading_id": 56,
+    "machine_id": "M019",
+    "vibration": 6.8,
+    "temperature": 75,
+    "recorded_at": "2026-07-26 13:35"
+  },
+  {
+    "reading_id": 57,
+    "machine_id": "M019",
+    "vibration": 6.9,
+    "temperature": 77,
+    "recorded_at": "2026-07-26 13:40"
+  },
+
+  {
+    "reading_id": 58,
+    "machine_id": "M020",
+    "vibration": 2.5,
+    "temperature": 45,
+    "recorded_at": "2026-07-26 13:45"
+  },
+  {
+    "reading_id": 59,
+    "machine_id": "M020",
+    "vibration": 2.6,
+    "temperature": 46,
+    "recorded_at": "2026-07-26 13:50"
+  },
+  {
+    "reading_id": 60,
+    "machine_id": "M020",
+    "vibration": 2.7,
+    "temperature": 47,
+    "recorded_at": "2026-07-26 13:55"
+  }
 ]

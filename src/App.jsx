@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 function App() {
+  const TEMPERATURE_THRESHOLD = 70;
+  const CONSECUTIVE_LIMIT = 3;
+
   const [data, setData] = useState([]);
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("All");
@@ -26,13 +29,46 @@ function App() {
       });
   }, []);
 
-  const filteredData = data.filter((item) => {
+  // Calculate alert status based on consecutive readings
+  const processedData = data.map((item, index) => {
+    let status = "Normal";
+
+    if (item.temperature > TEMPERATURE_THRESHOLD) {
+      let count = 1;
+
+      for (
+        let i = index - 1;
+        i >= 0 &&
+        data[i].machine_id === item.machine_id;
+        i--
+      ) {
+        if (data[i].temperature > TEMPERATURE_THRESHOLD) {
+          count++;
+        } else {
+          break;
+        }
+      }
+
+      if (count >= CONSECUTIVE_LIMIT) {
+        status = "Warning";
+      }
+    }
+
+    return {
+      ...item,
+      status,
+    };
+  });
+
+  const filteredData = processedData.filter((item) => {
     const searchMatch = item.machine_id
       .toLowerCase()
       .includes(search.toLowerCase());
 
     const filterMatch =
-      filter === "All" ? true : item.alert_flag === filter;
+      filter === "All"
+        ? true
+        : item.status === filter;
 
     return searchMatch && filterMatch;
   });
@@ -40,7 +76,7 @@ function App() {
   const totalMachines = filteredData.length;
 
   const warningCount = filteredData.filter(
-    (item) => item.alert_flag === "Warning"
+    (item) => item.status === "Warning"
   ).length;
 
   const avgTemperature =
@@ -57,7 +93,7 @@ function App() {
     filteredData.length > 0
       ? (
           filteredData.reduce(
-            (sum, item) => sum + (item.vibration || 0),
+            (sum, item) => sum + item.vibration,
             0
           ) / filteredData.length
         ).toFixed(1)
@@ -80,14 +116,11 @@ function App() {
       </div>
     );
   }
-
-  return (
+    return (
     <div className="container">
-
       <h1>Machine Condition Monitoring</h1>
 
       <div className="controls">
-
         <input
           type="text"
           placeholder="Search Machine ID..."
@@ -103,13 +136,11 @@ function App() {
           <option value="Normal">Normal</option>
           <option value="Warning">Warning</option>
         </select>
-
       </div>
 
       <div className="dashboard">
-
         <div className="card">
-          <h3>Total Machines</h3>
+          <h3>Total Readings</h3>
           <h2>{totalMachines}</h2>
         </div>
 
@@ -127,7 +158,6 @@ function App() {
           <h3>Avg Vibration</h3>
           <h2>{avgVibration}</h2>
         </div>
-
       </div>
 
       <p>
@@ -135,9 +165,7 @@ function App() {
       </p>
 
       <table>
-
         <thead>
-
           <tr>
             <th>ID</th>
             <th>Machine</th>
@@ -146,29 +174,25 @@ function App() {
             <th>Alert</th>
             <th>Recorded At</th>
           </tr>
-
         </thead>
 
-        <tbody>          {filteredData.length > 0 ? (
+        <tbody>
+          {filteredData.length > 0 ? (
             filteredData.map((item) => (
               <tr key={item.reading_id}>
                 <td>{item.reading_id}</td>
                 <td>{item.machine_id}</td>
-
-                <td>
-                  {item.vibration === null ? "N/A" : item.vibration}
-                </td>
-
+                <td>{item.vibration}</td>
                 <td>{item.temperature}</td>
 
                 <td
                   className={
-                    item.alert_flag === "Warning"
+                    item.status === "Warning"
                       ? "warning"
                       : "normal"
                   }
                 >
-                  {item.alert_flag}
+                  {item.status}
                 </td>
 
                 <td>{item.recorded_at}</td>
@@ -182,9 +206,7 @@ function App() {
             </tr>
           )}
         </tbody>
-
       </table>
-
     </div>
   );
 }
